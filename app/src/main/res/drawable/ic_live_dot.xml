@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Dot ka size -->
+    <size
+        android:width="12dp"
+        android:height="12dp" />
+
+    <!-- Green fill -->
+    <solid android:color="#00C853" />
+
+    <!-- White border -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFFFFF" />
+</shape>
